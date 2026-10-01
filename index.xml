@@ -5,12 +5,21 @@
     <link>https://syuntoku14.github.io/</link>
       <atom:link href="https://syuntoku14.github.io/index.xml" rel="self" type="application/rss+xml" />
     <description>Toshinori Kitamura</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Thu, 01 Jan 2026 00:00:00 +0000</lastBuildDate>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Thu, 24 Sep 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://syuntoku14.github.io/media/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_3.png</url>
       <title>Toshinori Kitamura</title>
       <link>https://syuntoku14.github.io/</link>
     </image>
+    
+    <item>
+      <title>Revisiting Subgradient Dominance in Robust MDPs: Counterexamples, Hardness, and Sufficient Conditions</title>
+      <link>https://syuntoku14.github.io/publication/kitamura-2026-revisiting/</link>
+      <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://syuntoku14.github.io/publication/kitamura-2026-revisiting/</guid>
+      <description>&lt;p&gt;Add the &lt;strong&gt;full text&lt;/strong&gt; or &lt;strong&gt;supplementary notes&lt;/strong&gt; for the publication here using Markdown formatting.&lt;/p&gt;
+</description>
+    </item>
     
     <item>
       <title>Emergence of exploration in policy gradient reinforcement learning via retrying</title>
@@ -35,15 +44,6 @@
       <link>https://syuntoku14.github.io/publication/kitamura-2026-randomized/</link>
       <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
       <guid>https://syuntoku14.github.io/publication/kitamura-2026-randomized/</guid>
-      <description>&lt;p&gt;Add the &lt;strong&gt;full text&lt;/strong&gt; or &lt;strong&gt;supplementary notes&lt;/strong&gt; for the publication here using Markdown formatting.&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>Revisiting Subgradient Dominance in Robust MDPs: Counterexamples, Hardness, and Sufficient Conditions</title>
-      <link>https://syuntoku14.github.io/publication/kitamura-2026-revisiting/</link>
-      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>https://syuntoku14.github.io/publication/kitamura-2026-revisiting/</guid>
       <description>&lt;p&gt;Add the &lt;strong&gt;full text&lt;/strong&gt; or &lt;strong&gt;supplementary notes&lt;/strong&gt; for the publication here using Markdown formatting.&lt;/p&gt;
 </description>
     </item>
@@ -282,62 +282,6 @@ OSXインターンめっちゃ良いので, 気になる人はぜひ&lt;a href=&
       <link>https://syuntoku14.github.io/admin/config.yml</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://syuntoku14.github.io/admin/config.yml</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>A Policy Gradient Primal-Dual Algorithm for Constrained MDPs with Uniform PAC Guarantees</title>
-      <link>https://syuntoku14.github.io/project/uopt-rpgpd/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://syuntoku14.github.io/project/uopt-rpgpd/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>fusion2urdf</title>
-      <link>https://syuntoku14.github.io/project/fusion2urdf/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://syuntoku14.github.io/project/fusion2urdf/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Japanese Translation of &#34;CMPUT 653 Theoretical Foundations of Reinforcement Learning&#34;</title>
-      <link>https://syuntoku14.github.io/project/rl-theory-book-translation/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://syuntoku14.github.io/project/rl-theory-book-translation/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Near-Optimal Policy Identification in Robust Constrained Markov Decision Processes via Epigraph Form</title>
-      <link>https://syuntoku14.github.io/project/epirc-pgs/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://syuntoku14.github.io/project/epirc-pgs/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>PyTorch-RL-IL (rlil)</title>
-      <link>https://syuntoku14.github.io/project/rlil/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://syuntoku14.github.io/project/rlil/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>ShinRL</title>
-      <link>https://syuntoku14.github.io/project/shinrl/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://syuntoku14.github.io/project/shinrl/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Variance Weighted MDVI</title>
-      <link>https://syuntoku14.github.io/project/dvw/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://syuntoku14.github.io/project/dvw/</guid>
       <description></description>
     </item>
     
